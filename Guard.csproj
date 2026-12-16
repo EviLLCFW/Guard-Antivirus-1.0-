@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0-windows</TargetFramework><UseWPF>true</UseWPF><OutputType>WinExe</OutputType><RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>false</SelfContained><DebugType>none</DebugType><NuGetAudit>false</NuGetAudit><PublishSingleFile>true</PublishSingleFile><EnableSingleFileAnalyzer>false</EnableSingleFileAnalyzer></PropertyGroup>
+<PropertyGroup>
+  <Version>1.0</Version>
+  <AssemblyVersion>1.0.0.0</AssemblyVersion>
+  <FileVersion>1.0.0.0</FileVersion>
+  <InformationalVersion>1.0</InformationalVersion>
+  <Product>Guard</Product>
+  <Company>EviLLCFW</Company>
+  <Authors>EviLLCFW</Authors>
+  <Description>Guard 1.0 · Developed by EviLLCFW</Description>
+  <ApplicationIcon>Guard.ico</ApplicationIcon>
+  <ApplicationManifest>app.manifest</ApplicationManifest>
+</PropertyGroup>
+<ItemGroup>
+  <FrameworkReference Include="Microsoft.WindowsDesktop.App.WindowsForms" />
+</ItemGroup>
+</Project>
